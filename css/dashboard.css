@@ -1,0 +1,17 @@
+.dashboard-card{
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-5px);
+}
+
+.dashboard-card h2{
+    font-size:35px;
+    font-weight:bold;
+}
+
+.dashboard-card h5{
+    color:#666;
+}

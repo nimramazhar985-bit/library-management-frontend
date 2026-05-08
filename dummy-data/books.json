@@ -1,0 +1,19 @@
+[
+  {
+    "title": "Laravel Basics",
+    "author": "John Doe",
+    "isbn": "123456",
+    "category": "Programming",
+    "quantity": 5,
+    "status": "Available"
+  },
+
+  {
+    "title": "PHP Guide",
+    "author": "Ali Khan",
+    "isbn": "654321",
+    "category": "Development",
+    "quantity": 0,
+    "status": "Issued"
+  }
+]

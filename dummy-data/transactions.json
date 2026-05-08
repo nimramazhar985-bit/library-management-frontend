@@ -1,0 +1,19 @@
+[
+  {
+    "book": "Laravel Basics",
+    "member": "Ali Khan",
+    "issue_date": "2026-05-01",
+    "due_date": "2026-05-10",
+    "return_date": "2026-05-08",
+    "status": "Returned"
+  },
+
+  {
+    "book": "PHP Guide",
+    "member": "Hina",
+    "issue_date": "2026-05-03",
+    "due_date": "2026-05-09",
+    "return_date": "",
+    "status": "Issued"
+  }
+]

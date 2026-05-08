@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Ali Khan",
+    "email": "ali@gmail.com",
+    "phone": "03001234567",
+    "status": "Active"
+  },
+
+  {
+    "name": "Hina",
+    "email": "hina@gmail.com",
+    "phone": "03121234567",
+    "status": "Inactive"
+  }
+]

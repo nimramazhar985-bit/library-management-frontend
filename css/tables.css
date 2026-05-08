@@ -1,0 +1,19 @@
+.table{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.table th{
+    text-align:center;
+    vertical-align:middle;
+}
+
+.table td{
+    vertical-align:middle;
+}
+
+.badge{
+    padding:8px 12px;
+    font-size:14px;
+}
